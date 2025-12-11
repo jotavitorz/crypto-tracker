@@ -36,7 +36,7 @@ export function Home() {
   }, [offset])
 
   async function getData(){
-    fetch(`https://rest.coincap.io/v3/assets?limit=10&offset=${offset}&apiKey=7f3497fc209937a0e188f335aa3d7ce1f5d4b53017e6fad07837f59437eca3b2`)
+    fetch(`https://rest.coincap.io/v3/assets?limit=10&offset=${offset}&apiKey=e9f5214a97f1bf82d068232305c8b6b85dcbfc4e2bd7ddd3ee65a807b71f4699`)
     .then(response => response.json())
     .then((data: DataProp) => {
       const coinsData = data.data;
@@ -64,7 +64,6 @@ export function Home() {
         return formated;
       })
 
-      // console.log(formatedResult);
       const listCoins = [...coins, ...formatedResult];
       setCoins(listCoins);
 
