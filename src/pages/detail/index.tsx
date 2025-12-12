@@ -24,7 +24,7 @@ export function Detail() {
   useEffect(() => {
     async function getCoin(){
       try {
-        fetch(`https://rest.coincap.io/v3/assets/${cripto}?apiKey=7f3497fc209937a0e188f335aa3d7ce1f5d4b53017e6fad07837f59437eca3b2`)
+        fetch(`https://rest.coincap.io/v3/assets/${cripto}?apiKey=e9f5214a97f1bf82d068232305c8b6b85dcbfc4e2bd7ddd3ee65a807b71f4699`)
         .then(response => response.json())
         .then((data: DataProps) => {
 
